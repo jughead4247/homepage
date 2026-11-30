@@ -152,6 +152,10 @@
     </url>
 
     <url>
+        <loc>https://apocalypsequizzes.com/the-walking-dead/zombie-survival-quiz/</loc>
+    </url>
+
+    <url>
         <loc>https://apocalypsequizzes.com/walking-dead-characters-quiz/</loc>
     </url>
 
@@ -244,6 +248,10 @@
         <loc>https://apocalypsequizzes.com/train-to-busan-quiz/</loc>
     </url>
 
+    <url>
+        <loc>https://apocalypsequizzes.com/train-to-busan-peninsula-quiz/</loc>
+    </url>
+
     <!-- I Am Legend Quiz -->
     <url>
         <loc>https://apocalypsequizzes.com/i-am-legend-quiz/</loc>
@@ -310,6 +318,10 @@
 
     <url>
         <loc>https://apocalypsequizzes.com/the-hunger-games-mockingjay-part-2-quiz/</loc>
+    </url>
+    
+    <url>
+        <loc>https://apocalypsequizzes.com/the-hunger-games/sunrise-on-the-reaping/</loc>
     </url>
 
     <!-- The Cloverfield Paradox -->
@@ -442,5 +454,14 @@
     <!-- Spartacus -->
     <url>
         <loc>https://apocalypsequizzes.com/spartacus/season-1-quiz/</loc>
+    </url>
+
+    <!-- Apocalypse Z -->
+    <url>
+        <loc>https://apocalypsequizzes.com/apocalypse-z/new-world-quiz/</loc>
+    </url>
+
+    <url>
+        <loc>https://apocalypsequizzes.com/apocalypse-z/the-beginning-of-the-end-quiz/</loc>
     </url>
 </urlset>
