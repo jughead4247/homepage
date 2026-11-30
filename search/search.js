@@ -286,6 +286,46 @@ const quizzes = [
         "https://apocalypsequizzes.com/the-boys/season-1-quiz/"
 },
 
+    {
+    title: "Apocalypse Z: The Beginning of the End Quiz",
+
+    description:
+        "Test your knowledge of Apocalypse Z: The Beginning of the End, Manel, the TSJ virus, Julia, Belén, the infected, the zombie outbreak, dangerous survivors, and Manel's desperate journey to find safety.",
+
+    categories:
+        "Apocalypse Z Apocalypse Z The Beginning of the End Apocalypse Z quiz The Beginning of the End quiz Manel Manel Loureiro Julia Belén Lucía Gabriela Viktor Pritchenko Ushakov Sister Cecilia TSJ virus zombie virus infected zombies zombie outbreak zombie apocalypse Spanish zombie movie Spanish horror movie Galicia Spain Arousa Estuary Carles Torrens 2024 movie zombie survival post apocalyptic world survival horror horror movie action thriller film trivia movie quiz zombie movie quiz",
+
+    url:
+        "https://apocalypsequizzes.com/apocalypse-z/the-beginning-of-the-end-quiz/"
+},
+
+
+{
+    title: "Peninsula (2020) Quiz",
+
+    description:
+        "Test your knowledge of Peninsula, the Train to Busan sequel, Jung-seok, Min-jung, Chul-min, Joon-yi, Yu-jin, Unit 631, the money truck mission, and the zombie-infested Korean Peninsula.",
+
+    categories:
+        "Peninsula Peninsula 2020 Peninsula movie Peninsula quiz Peninsula movie quiz Train to Busan Peninsula Train to Busan sequel Train to Busan universe Korean zombie movie Korean horror movie Korean action movie Jung-seok Min-jung Chul-min Joon-yi Yu-jin Elder Kim Captain Seo Sergeant Hwang Unit 631 zombie unit zombie arena money truck cash recovery mission evacuation ship South Korea Korean Peninsula zombie outbreak zombie apocalypse infected zombies zombie survival post apocalyptic Korea Yeon Sang-ho 2020 film action horror thriller movie trivia zombie movie quiz film quiz",
+
+    url:
+        "https://apocalypsequizzes.com/train-to-busan-peninsula-quiz/"
+},
+
+{
+    title: "Could You Survive The Walking Dead?",
+
+    description:
+        "Test your survival instincts in The Walking Dead universe. Face questions about walker behavior, dangerous herds, variant walkers, hostile groups, survivor communities, supply runs, safe bases, food, water, and surviving a zombie apocalypse.",
+
+    categories:
+        "The Walking Dead The Walking Dead quiz Could You Survive The Walking Dead Walking Dead survival quiz zombie survival quiz zombie apocalypse survival test survival instincts survival skills walker walkers walker behavior variant walkers zombie variants zombie herds horde Whisperers Saviors Terminus Alexandria Commonwealth Woodbury Wolves Claimers Rick Grimes Daryl Dixon Michonne Carol Negan zombie outbreak zombie attacks hostile survivors survivor communities post apocalyptic world safe base survival shelter food supply water supply supply runs emergency supplies generators fuel electricity farming scavenging resource management group survival long term survival television series TV show quiz zombie TV series horror survival drama apocalypse quiz",
+
+    url:
+        "https://apocalypsequizzes.com/the-walking-dead/zombie-survival-quiz/"
+},
+
         {
         title: "Game of Thrones Personality Quiz",
 
@@ -501,6 +541,31 @@ const quizzes = [
             "https://apocalypsequizzes.com/alice-in-borderland-s2-trivia/"
     },
 
+    {
+    title: "Apocalypse Z: New World Quiz",
+
+    description:
+        "Test your knowledge of Apocalypse Z: New World, Roberto, Marina, Tae, Core, Operation Ithaca, the Canary Islands, mainland Spain, the military expedition, and the dangerous infected hordes.",
+
+    categories:
+        "Apocalypse Z Apocalypse Z New World Apocalypse Z New World quiz New World movie quiz Roberto Marina Tae Core Pritchenko Major Joaquín De Luna González Escalona Lucía Operation Ithaca Canary Islands mainland Spain Madrid Cuatro Vientos Las Palmas bullring zombie apocalypse zombie outbreak infected zombies zombie hordes military expedition zombie survival post apocalyptic Spain Spanish zombie movie zombie action movie zombie thriller movie sequel apocalypse movie film trivia movie quiz zombie movie quiz",
+
+    url:
+        "https://apocalypsequizzes.com/apocalypse-z/new-world-quiz/"
+},
+
+{
+    title: "The Hunger Games: Sunrise on the Reaping Quiz",
+
+    description:
+        "Test your knowledge of The Hunger Games: Sunrise on the Reaping, young Haymitch Abernathy, Lenore Dove Baird, Maysilee Donner, the Second Quarter Quell, District 12, the 50th Hunger Games, and the deadly arena.",
+
+    categories:
+        "The Hunger Games The Hunger Games Sunrise on the Reaping Sunrise on the Reaping quiz Hunger Games quiz Hunger Games movie quiz Haymitch Abernathy young Haymitch Lenore Dove Baird Maysilee Donner Ampert Latier Louella McCoy Lou Lou Plutarch Heavensbee Katniss Everdeen Panem District 12 Capitol Second Quarter Quell 50th Hunger Games 50th anniversary Hunger Games tributes tribute selection reaping deadly arena Quarter Quell arena alliances sabotage plot Snow dystopian world dystopian movie science fiction movie survival movie Suzanne Collins Hunger Games franchise film trivia movie quiz",
+
+    url:
+        "https://apocalypsequizzes.com/the-hunger-games/sunrise-on-the-reaping/"
+},
 
     {
         title: "Alice in Borderland Season 3 Quiz",
