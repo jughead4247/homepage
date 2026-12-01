@@ -593,6 +593,19 @@ const quizzes = [
         "https://apocalypsequizzes.com/house-of-the-dragon/season-1-quiz/"
 },
 
+    {
+    title: "The End of Oak Street (2026) Quiz",
+
+    description:
+        "Test your knowledge of The End of Oak Street (2026), the Platt family, Denise, Greg, Audrey, Brian, Jeannette Christiansen, Starbuck, Flowervale, Michigan, prehistoric creatures, mysterious wormholes, and the strange events that transport a suburban neighborhood out of 1982.",
+
+    categories:
+        "The End of Oak Street The End of Oak Street 2026 The End of Oak Street quiz End of Oak Street movie quiz Oak Street movie quiz sci fi apocalypse movie movie trivia Denise Platt Greg Platt Audrey Platt Brian Platt Jeannette Christiansen Starbuck Mel Jacobs Mrs Valcourt Platt family Flowervale Flowervale Michigan 1982 prehistoric creatures prehistoric world dinosaurs ancient creatures wormhole wormholes time travel time displacement neighborhood transported through time suburban neighborhood science fiction movie sci fi movie adventure movie thriller movie prehistoric adventure movie apocalypse movie movie quiz film trivia movie questions",
+
+    url:
+        "https://apocalypsequizzes.com/the-end-of-oak-street-quiz/"
+},
+    
         {
         title: "Game of Thrones Season 8 Quiz",
 
