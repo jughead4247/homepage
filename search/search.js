@@ -951,6 +951,18 @@ const quizzes = [
             "https://apocalypsequizzes.com/dawn-of-the-planet-of-the-apes-quiz/"
     },
 
+{
+    title: "Travelers – Season 1 Quiz",
+
+    description:
+        "Test your knowledge of Travelers Season 1, Grant MacLaren, Marcy Warton, Philip Pearson, Carly Shannon, Trevor Holden, the Director, Traveler protocols, consciousness transfers, the antimatter operation, Helios-685, the Quantum Frame, T.E.L.L. system, Grace Day, and the first season's major missions and events.",
+
+    categories:
+        "Travelers Travelers Season 1 Travelers Season 1 quiz Travelers season 1 trivia sci fi TV series science fiction television show Netflix series Grant MacLaren Marcy Warton Philip Pearson Carly Shannon Trevor Holden David Mailer Grace Day Director Traveler protocols consciousness transfer time travel future Travelers missions antimatter operation Helios-685 Quantum Frame T.E.L.L. TELL system Traveler teams host bodies historical deaths changing the future artificial intelligence AI science fiction TV trivia TV quiz series quiz",
+
+    url:
+        "https://apocalypsequizzes.com/travelers/season-1-quiz/"
+},
 
     {
         title: "War for the Planet of the Apes Quiz",
@@ -1020,6 +1032,18 @@ const quizzes = [
             "https://apocalypsequizzes.com/moonfall-quiz/"
     },
 
+    {
+    title: "Travelers – Season 3 Quiz",
+
+    description:
+        "Test your knowledge of Travelers Season 3, Grant MacLaren, Marcy Warton, Philip Pearson, Trevor Holden, David Mailer, Ilsa, Traveler 001, the Faction, the Historians, the destruction of the Archives, David's final mission, and Protocol Omega.",
+
+    categories:
+        "Travelers Travelers Season 3 Travelers Season 3 quiz Travelers season 3 trivia sci fi TV series science fiction television show Netflix series Grant MacLaren Marcy Warton Philip Pearson Trevor Holden Carly Shannon David Mailer Joanne Yates Grace Day Ilsa Traveler 001 Faction Historians Archives Protocol Omega Aleksander Travelers missions Traveler identity consciousness transfer time travel future Director Travelers finale season 3 episodes TV trivia TV quiz science fiction quiz series quiz",
+
+    url:
+        "https://apocalypsequizzes.com/travelers/season-3-quiz/"
+},
     
     {
         title: "Elysium Quiz",
@@ -1159,6 +1183,18 @@ const quizzes = [
             "https://apocalypsequizzes.com/alien-invasion-survival-quiz/"
     },
 
+    {
+    title: "Travelers – Season 2 Quiz",
+
+    description:
+        "Test your knowledge of Travelers Season 2, Grant MacLaren and his team, Marcy Warton, Philip Pearson, Carly Shannon, Trevor Holden, the Director, the Faction, Vincent Ingram, Grace Day, the Quantum Frame, Traveler protocols, the Fraser meteorite, and the major events of the second season.",
+
+    categories:
+        "Travelers Travelers Season 2 Travelers Season 2 quiz Travelers season 2 trivia sci fi TV series science fiction television show Netflix series Grant MacLaren Marcy Warton Philip Pearson Carly Shannon Trevor Holden David Mailer Kat MacLaren Vincent Ingram Grace Day Director Faction Quantum Frame Fraser meteorite engineered virus antimatter consciousness transfer Traveler protocols Travelers missions time travel future Grand Plan kidnappings Travelers season 2 finale TV trivia TV quiz science fiction quiz series quiz",
+
+    url:
+        "https://apocalypsequizzes.com/travelers/season-2-quiz/"
+},
 
     {
         title: "Nuclear Winter Survival Quiz",
